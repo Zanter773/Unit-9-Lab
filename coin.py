@@ -6,16 +6,10 @@ class Coin:
 
     def toss(self):
         flip = random.randint(0,1)
-        if flip == 0:
-            __sideup = "heads"
+        if flip != 0:
+            self.__sideup = "heads"
         else:
-             __sideup = "tails"
+            self.__sideup = "tails"
     
     def get_sideup(self):
         return self.__sideup
-
-
-
-coin1 = Coin()
-coin1.toss()
-print(coin1.get_sideup())

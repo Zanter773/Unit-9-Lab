@@ -7,10 +7,10 @@ class Player:
         self.__coin = Coin()
 
     def toss_coin(self):
-        self.__coin.toss()
+        return self.__coin.toss()
     
     def get_coin_side(self):
-        return self.__coin
+        return(self.__coin.get_sideup())
     
     def win_coin(self):
         self.__wallet += 1
@@ -23,4 +23,3 @@ class Player:
     
     def get_name(self):
         return self.__name
-    
