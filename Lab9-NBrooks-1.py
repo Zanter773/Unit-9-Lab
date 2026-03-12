@@ -12,7 +12,7 @@ def main():
         if answer != 'y':
             break
         else:
-            print("Tossing...")
+            print("\nTossing...")
             player1.toss_coin()
             player2.toss_coin()
             print(f'{player1.get_name()} tossed {player1.get_coin_side()}.')
@@ -25,23 +25,27 @@ def main():
                 print("That's a match! Player 1 Wins!")
                 player1.win_coin()
                 player2.lose_coin()
-                print(player1.get_wallet())
-                print(player2.get_wallet())
+                
             else:
                 print("That's not a match! Player 2 Wins!")
                 player2.win_coin()
                 player1.lose_coin()
-                print(player1.get_wallet())
-                print(player2.get_wallet())
+        print(f'\n{player1.get_name()} has {player1.get_wallet()} coins.')
+        print(f'{player2.get_name()} has {player2.get_wallet()} coins.')
 
-        player1_Final = player1.get_wallet()
-        player2_Final = player2.get_wallet()
-        if player1_Final > player2_Final:
-            print(f"{player1.get_name()} wins!")
-        elif player1_Final == player2_Final:
-            print(f"{player2.get_name()} wins!")
-        else:
-            print("It's a draw!")
+
+    player1_Final = player1.get_wallet()
+    player2_Final = player2.get_wallet()
+    if player1_Final > player2_Final:
+        print(f"\n{player1.get_name()} wins!")
+    elif player1_Final < player2_Final:
+        print(f"\n{player2.get_name()} wins!")
+    else:
+        print("\nIt's a draw!")
+
+    print("Final Scores\n---------------------")
+    print(f'{player1.get_name()}: {player1.get_wallet()}')
+    print(f'{player2.get_name()}: {player2.get_wallet()}')
 
 
             
