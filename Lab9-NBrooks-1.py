@@ -1,5 +1,11 @@
+"""
+Nathan Brooks
+3/13/2026
+The main code that actually allows the game to be played.
+It uses player.py to make the players to allow the game to be played.
+"""
+
 from player import Player
-import coin
 
 def main():
     
